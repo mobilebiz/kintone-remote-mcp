@@ -987,8 +987,9 @@ Dockerfile は上流の `docker/Dockerfile` (distroless + pnpm) を踏襲する�
 ENTRYPOINT を `dist/http-server.js` に変え、`EXPOSE 8080` / `PORT` を Cloud Run に合わせる。
 
 > [!NOTE]
-> **2026-11 時点では、実行用のイメージを一時的に `node:22.23.5-slim` にしている。**
-> Node.js のセキュリティ修正（v22.23.5）が distroless にまだ入っていないため。
+> **2026-12 時点では、実行用のイメージを一時的に `node:22.24.0-slim` にしている。**
+> 2026-11 の Node.js セキュリティ修正（v22.23.5）が distroless に入っていなかったため node:slim に切り替え、
+> 2026-12 の修正（v22.24.0）でパッチ版を上げた。
 > 非 root（`USER node`）で動かす。distroless が追いついたら戻す（戻し方は Dockerfile に書いてある）。
 
 **その他の考慮**
