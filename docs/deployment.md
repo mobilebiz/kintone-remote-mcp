@@ -463,12 +463,13 @@ gcloud run services update $SERVICE --region=$REGION --project=$PROJECT_ID \
 > このときの構成: リージョン `asia-northeast1` /
 > `MAX_CONCURRENT_TOTAL=2` / `--max-instances=1` / 読み取りのみ。
 >
-> **現在稼働しているのは `kintone-remote-mcp-00023-sg6`**（2026-11-13）。
-> Node.js のセキュリティ修正（v22.23.5）を入れるための再デプロイで、
-> 実行用のイメージは一時的に `node:22.23.5-slim`（Dockerfile 参照）。
+> **現在稼働しているのは `kintone-remote-mcp-00024-64z`**（2026-12-10）。
+> Node.js の 12 月のセキュリティ修正（v22.24.0）を入れるための再デプロイで、
+> 実行用のイメージは一時的に `node:22.24.0-slim`（Dockerfile 参照）。
 > WARNING 以上の起動ログは0件、起動ログの `encryptionKey` は `kms`。
+> （その前は `00023-sg6`、2026-11-13、v22.23.5）
 >
-> 構成（2026-11-13 に `gcloud run services describe` で確認）:
+> 構成（2026-11-13 に `gcloud run services describe` で確認。`00024-64z` は `--source` だけの再デプロイで引き継いでいる）:
 >
 > | 項目 | 値 |
 > | --- | --- |
