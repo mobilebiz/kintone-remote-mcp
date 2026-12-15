@@ -7,7 +7,7 @@
 
 ## エミュレータで動かす
 
-Firestore エミュレータは **Java 21 以上**を要求する。
+Firestore エミュレータは **Java 25 以上**を要求する（2026-12 時点の版。以前は 21 以上だった）。
 このリポジトリを動かした環境では、`gcloud` が拾う既定の Java が 17 だったため
 明示的に新しい JDK を渡す必要があった。
 
@@ -15,7 +15,7 @@ Firestore エミュレータは **Java 21 以上**を要求する。
 # 1. エミュレータを入れる（初回のみ）
 gcloud components install cloud-firestore-emulator
 
-# 2. 起動する。Java 21+ を PATH の先頭に置く
+# 2. 起動する。Java 25+ を PATH の先頭に置く
 PATH="/opt/homebrew/opt/openjdk/bin:$PATH" \
   gcloud emulators firestore start --host-port=127.0.0.1:8411
 
